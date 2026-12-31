@@ -4,7 +4,7 @@
 
 ## About Me
 
-With a background in clinical nursing and medical device
+With a background in clinical and medical device
 entrepreneurship, I am developing my technical capabilities
 in artificial intelligence, computational neuroscience
 and digital health.
